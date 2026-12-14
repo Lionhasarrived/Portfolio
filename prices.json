@@ -1,32 +1,32 @@
 {
   "us": {
     "NVDA": {
-      "price": 127.53,
-      "change_pct": 1.56
+      "price": 123.62,
+      "change_pct": -3.07
     },
     "VOO": {
-      "price": 648.43,
-      "change_pct": 0.26
+      "price": 641.02,
+      "change_pct": -1.14
     },
     "WULF": {
-      "price": 9.24,
-      "change_pct": -9.41
+      "price": 8.71,
+      "change_pct": -5.74
     },
     "KRKNF": {
       "price": 2.15,
       "change_pct": 0.94
     },
     "IBKR": {
-      "price": 77.12,
-      "change_pct": -0.27
+      "price": 77.97,
+      "change_pct": 1.1
     }
   },
   "pk": {
     "LUCK": {
       "price": 907.65,
-      "change_pct": 118.8
+      "change_pct": 116.66
     }
   },
   "poke": {},
-  "updated": "2026-12-13T20:38:51.730853+00:00"
+  "updated": "2026-12-14T23:57:51.175831+00:00"
 }
